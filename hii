@@ -1,0 +1,15 @@
+import numpy as np
+import matplotlib.pyplot as plt
+
+q = np.linspace(0, 10, 200)
+TC_SR40 = 640 + 2.5*q**4
+
+plt.figure(figsize=(7,5))
+plt.plot(q, TC_SR40, color="blue", label="TC_SR,40(q) = 640 + 2.5q^4")
+plt.axhline(640, color="red", linestyle="--", label="Fixed Cost = 640")
+plt.xlabel("Output q (seatings/day)")
+plt.ylabel("Total Cost (€)")
+plt.title("Part B: Short-run Total Cost Curve (K=40)")
+plt.legend()
+plt.grid(True)
+plt.show()
